@@ -8,7 +8,7 @@ class AIAnalyticsService:
     """Service to handle AI-powered SQL generation and query execution"""
     
     def __init__(self):
-        self.api_key = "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   "  # Replace with your key
+        self.api_key = ""  # Replace with your key
         self.api_url = "https://openrouter.ai/api/v1/chat/completions"
         
         # Database schema for context
